@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/diliprx/leetcode/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/diliprx/leetcode/tree/master/0292-nim-game) |
 | [0342-power-of-four](https://github.com/diliprx/leetcode/tree/master/0342-power-of-four) |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0367-valid-perfect-square](https://github.com/diliprx/leetcode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/diliprx/leetcode/tree/master/0371-sum-of-two-integers) |
 | [0396-rotate-function](https://github.com/diliprx/leetcode/tree/master/0396-rotate-function) |
@@ -662,6 +663,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/diliprx/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/diliprx/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/diliprx/leetcode/tree/master/0200-number-of-islands) |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/diliprx/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/diliprx/leetcode/tree/master/0463-island-perimeter) |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/diliprx/leetcode/tree/master/0671-second-minimum-node-in-a-binary-tree) |
@@ -676,6 +678,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/diliprx/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/diliprx/leetcode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/diliprx/leetcode/tree/master/0200-number-of-islands) |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/diliprx/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/diliprx/leetcode/tree/master/0463-island-perimeter) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/diliprx/leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -825,4 +828,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/diliprx/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
