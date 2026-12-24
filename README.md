@@ -850,4 +850,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/diliprx/leetcode/tree/master/0365-water-and-jug-problem) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/diliprx/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
